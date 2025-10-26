@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 
 const remove = async () => {
-  const path = "fileToRemove.txt";
+  const path = "src/fs/files/fileToRemove.txt";
 
   try {
     await fs.access(path);

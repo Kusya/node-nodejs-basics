@@ -1,8 +1,8 @@
 import fs from "node:fs/promises";
 
 const rename = async () => {
-  const from = "wrongFilename.txt";
-   const to = "properFilename.md";
+  const from = "./src/fs/files/wrongFilename.txt";
+   const to = "./src/fs/files/properFilename.md";
    try {
      await fs.access(from);
    } catch (err) {

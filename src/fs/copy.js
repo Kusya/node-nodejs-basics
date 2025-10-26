@@ -1,8 +1,8 @@
 import fs from "node:fs/promises";
 
 const copy = async () => {
-  const src = "files";
-  const dest = "files_copy";
+  const src = "src/fs/files";
+  const dest = "src/fs/files_copy";
   try {
     await fs.access(src);
   } catch (err) {

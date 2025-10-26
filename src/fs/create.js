@@ -1,6 +1,6 @@
 import fs from 'node:fs/promises';
 const create = async () => {
-  const fileName = 'fresh.txt';
+  const fileName = './src/fs/files/fresh.txt';
   const fileContent = 'I am fresh and young';
   
   try {

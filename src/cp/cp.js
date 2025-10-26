@@ -1,7 +1,7 @@
 import { spawn } from "child_process";
 
 const spawnChildProcess = async (args) => {
-  const child = spawn("node", ["./files/script.js", ...args], {
+  const child = spawn("node", ["./src/cp/files/script.js", ...args], {
     stdio: ["pipe", "pipe", "inherit"],
   });
 

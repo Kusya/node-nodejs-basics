@@ -3,8 +3,8 @@ import zlib from 'zlib';
 import path from 'path';
 
 const compress = async () => {
- const inputPath = path.resolve('./files/fileToCompress.txt');
-  const outputPath = path.resolve('./files/archive.gz');
+ const inputPath = path.resolve('./src/zip/files/fileToCompress.txt');
+  const outputPath = path.resolve('./src/zip/files/archive.gz');
 
   const readStream = fs.createReadStream(inputPath);
   const writeStream = fs.createWriteStream(outputPath);

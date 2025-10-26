@@ -1,7 +1,7 @@
-import { readdir } from 'node:fs/promises';
+import { readdir } from "node:fs/promises";
 
 const list = async () => {
-  const folder = "files";
+  const folder = "src/fs/files";
 
   try {
     const files = await readdir(folder);

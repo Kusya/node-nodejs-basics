@@ -2,7 +2,7 @@ import { createReadStream } from "node:fs";
 import { createHash } from "node:crypto";
 
 const calculateHash = async () => {
-  const filename = "./files/fileToCalculateHashFor.txt";
+  const filename = "./src/hash/files/fileToCalculateHashFor.txt";
 
   const hash = createHash("sha256");
 

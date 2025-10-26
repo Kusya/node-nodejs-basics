@@ -3,7 +3,7 @@ import os from "os";
 
 const createWorkerTread = (i) => {
   return new Promise((resolve, reject) => {
-    const worker = new Worker("./worker.js");
+    const worker = new Worker("./src/wt/worker.js");
     worker.postMessage(i);
     worker.on("message", (result) =>
       resolve({
